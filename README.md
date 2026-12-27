@@ -1,13 +1,13 @@
-# minecraft-badlion
+# badlion
 
-A [Prometheus](https://github.com/prometheusreengineering/prometheus-minecraft) patch for Badlion Client that unlocks
+A [Prometheus](https://github.com/prometheusreengineering/prometheus) patch for Badlion Client that unlocks
 every cosmetic in your game and saves what you equip. Unlike the other patches it's not a Mixin loaded by the generic
 loader — Badlion has no mod loader, so this is a standalone native agent you launch with a script.
 
-[![Download Count](https://img.shields.io/github/downloads/prometheusreengineering/minecraft-badlion/total?style=for-the-badge)](https://github.com/prometheusreengineering/minecraft-badlion/releases/)
+[![Download Count](https://img.shields.io/github/downloads/prometheusreengineering/badlion/total?style=for-the-badge)](https://github.com/prometheusreengineering/badlion/releases/)
 [![Discord](https://img.shields.io/discord/1197794960985043034?style=for-the-badge&label=Discord&color=rgb(88%2C%20101%2C%20242)%20)](https://discord.gg/BFDWmPfmXg)
-[![Unit tests](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fprometheusreengineering%2Fminecraft-badlion%2Fbadges%2Funit-tests.json&style=for-the-badge)](https://github.com/prometheusreengineering/minecraft-badlion/actions/workflows/tests.yml)
-[![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fprometheusreengineering%2Fminecraft-badlion%2Fbadges%2Fcoverage.json&style=for-the-badge)](https://github.com/prometheusreengineering/minecraft-badlion/actions/workflows/tests.yml)
+[![Unit tests](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fprometheusreengineering%2Fbadlion%2Fbadges%2Funit-tests.json&style=for-the-badge)](https://github.com/prometheusreengineering/badlion/actions/workflows/tests.yml)
+[![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fprometheusreengineering%2Fbadlion%2Fbadges%2Fcoverage.json&style=for-the-badge)](https://github.com/prometheusreengineering/badlion/actions/workflows/tests.yml)
 
 ## Compatibility
 
@@ -45,7 +45,7 @@ Fully quit Lunar, then run:
 launch.bat
 ```
 
-It downloads the latest `blunlock.dll` from this repo's [releases](https://github.com/prometheusreengineering/minecraft-badlion/releases/latest),
+It downloads the latest `blunlock.dll` from this repo's [releases](https://github.com/prometheusreengineering/badlion/releases/latest),
 caches it, sets `JAVA_TOOL_OPTIONS`, and starts Lunar's launcher. Then start Badlion from the Lunar GUI. It
 self-updates on every launch, falls back to the cached DLL when offline, and runs a locally built DLL instead if you
 set `BLUNLOCK_DLL` to its path. To build one, see [CONTRIBUTING.md](CONTRIBUTING.md#building).

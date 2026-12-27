@@ -18,5 +18,5 @@ which Badlion build and Minecraft version, and attach the relevant `_unlock.log`
       never crashes the game.
 - [ ] I hook native methods by name and don't hardcode obfuscated `net.badlion.*` class names.
 - [ ] The agent's files stay the source of truth: changes are persisted, and `updateCosmetic` never reaches the server.
-- [ ] I followed the [AI policy](https://github.com/prometheusreengineering/minecraft-badlion/blob/main/CONTRIBUTING.md#ai): I wrote or understand every line, and I'm the one discussing
+- [ ] I followed the [AI policy](https://github.com/prometheusreengineering/badlion/blob/main/CONTRIBUTING.md#ai): I wrote or understand every line, and I'm the one discussing
       this PR.

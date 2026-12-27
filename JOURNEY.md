@@ -1,6 +1,6 @@
 # The reverse-engineering journey
 
-Badlion Client is the hardest target in the [Prometheus](https://github.com/prometheusreengineering/prometheus-minecraft)
+Badlion Client is the hardest target in the [Prometheus](https://github.com/prometheusreengineering/prometheus)
 family: fully obfuscated, launched by Lunar's launcher, no mod loader, encrypted
 classes, a native command line and a startup tamper check. This is how the
 unlock was found. The short version is in the [README](README.md); the hooks it
