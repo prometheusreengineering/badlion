@@ -828,7 +828,7 @@ static void extract_name(const char *arr, size_t os, size_t oe, char *out, size_
 /* Write one cosmetic's own JSON object verbatim to dumps\<TYPE>\<ID>.json.
  * The catalog is rebuilt every launch, so this skips the write when the file
  * already holds exactly that content. Returns 1 if it wrote, 0 otherwise.
- * Mirrors minecraft-essential's dumps\<TYPE>\<ID>.json. */
+ * Mirrors essential's dumps\<TYPE>\<ID>.json. */
 static int dump_cosmetic(const char *type, int id, const char *obj, size_t obj_len)
 {
     if (!type || !type[0] || id < 0)

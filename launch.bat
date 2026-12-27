@@ -7,7 +7,7 @@ rem ---------------------------------------------------------------------------
 rem  Downloads the latest blunlock.dll from GitHub Releases, caches it in the
 rem  shared Prometheus folder, and starts Lunar Client with it attached as a
 rem  JVMTI agent. Run this instead of Lunar's own launcher: it self-updates the
-rem  DLL on every launch, the way the prometheus-minecraft loader does.
+rem  DLL on every launch, the way the Prometheus loader does.
 rem
 rem  Fully quit Lunar before running it, so the whole chain
 rem  (Lunar -> Badlion launcher -> javaw) inherits JAVA_TOOL_OPTIONS.
@@ -19,7 +19,7 @@ rem    BLUNLOCK_DLL   use this local DLL and skip the download (development)
 rem    PROMETHEUS_FOLDER   base data folder (same override the agent honours)
 rem ===========================================================================
 
-if not defined BADLION_REPO set "BADLION_REPO=prometheusreengineering/minecraft-badlion"
+if not defined BADLION_REPO set "BADLION_REPO=prometheusreengineering/badlion"
 if not defined LUNAR_EXE    set "LUNAR_EXE=%LOCALAPPDATA%\Programs\Lunar Client\Lunar Client.exe"
 
 rem --- cache location: the shared Prometheus folder's badlion\bin -------------

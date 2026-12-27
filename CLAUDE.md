@@ -15,7 +15,7 @@ Prometheus patch for Badlion Client: a native JVMTI agent that unlocks every cos
 
 - `equipped.txt`: the equipped set, keyed by **(id, type)** — a cosmeticId is only unique within a type — one active per type, re-applied at login via each item's `"active":true` flag.
 - `settings/<key>.json`: the raw `updateCosmetic` argument per cosmetic. `settings_key` keys by (id, type); never let one type's settings overwrite another's.
-- `dumps/<TYPE>/<ID>.json`: one file per cosmetic (every type, not just unlocked ones), written verbatim and skip-if-unchanged during the catalog build, mirroring minecraft-essential's `dumps/`.
+- `dumps/<TYPE>/<ID>.json`: one file per cosmetic (every type, not just unlocked ones), written verbatim and skip-if-unchanged during the catalog build, mirroring essential's `dumps/`.
 - `bin/blunlock.dll`: the agent `launch.bat` cached. `_unlock.log`: the agent's log (`logmsg`).
 - `catalog.json`, `fullcatalog.json`, `fullstore.json`: optional pre-built fallbacks, read at startup; superseded by the in-process build. `real_latest.json`: a capture of the real store response, for debugging.
 
